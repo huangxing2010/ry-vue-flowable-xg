@@ -13,14 +13,14 @@
     <a href="https://gitee.com/xnqysabout/ry-vue-flowable-xg">
 	  <img alt="旗舰版" src="https://gitee.com/xnqysabout/oa-flow-pms/raw/master/doc/images/btn01.png" width="72px" height="24px">
     </a>
-    <a href="http://item.doc.xnqys.cn/saas">
+    <a href="https://pms.deercoding.com.cn">
 	  <img alt="SAAS版" src="https://gitee.com/xnqysabout/oa-flow-pms/raw/master/doc/images/btn03.png" width="72px" height="24px">
     </a>
 </p>
 
 # 新版发布
 * 旗舰版请移步：[工程项目管理系统V2.0.3](https://gitee.com/xnqysabout/oa-flow-pms)
-* SAAS版：开发中...
+* SaaS版：已经正式发布，系统以项目全生命周期闭环管理为核心设计理念,欢迎免费体验：[pms.deercoding.com.cn](https://pms.deercoding.com.cn) 
 
 # 功能对比
 <p align="center">
